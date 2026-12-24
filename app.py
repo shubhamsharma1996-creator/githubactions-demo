@@ -17,3 +17,5 @@ if __name__ == "__main__":
     print("Python application executed successfully!")
 
     print("End of program.")
+
+    print("Program finished.")
