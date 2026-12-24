@@ -15,3 +15,7 @@ if __name__ == "__main__":
     print(f"Addition result: {result}")
 
     print("Python application executed successfully!")
+
+    print("End of program.")
+
+    print("Program finished.")
